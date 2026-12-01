@@ -1,4 +1,4 @@
-\# Web Scraping de Preços de Livros
+\#Web Scraping de Preços de Livros
 
 
 
@@ -10,7 +10,7 @@ A aplicação, feita em Python, coleta automaticamente os preços dos livros do 
 
 
 
-\## O que a aplicação faz
+\##O que a aplicação faz
 
 
 
@@ -26,7 +26,7 @@ A aplicação, feita em Python, coleta automaticamente os preços dos livros do 
 
 
 
-\## Bibliotecas utilizadas
+\##Bibliotecas utilizadas
 
 
 
@@ -36,7 +36,7 @@ A aplicação, feita em Python, coleta automaticamente os preços dos livros do 
 
 
 
-\## Como executar
+\##Como executar
 
 
 
@@ -52,7 +52,7 @@ A aplicação, feita em Python, coleta automaticamente os preços dos livros do 
 
 
 
-\## Questões éticas
+\##Questões éticas
 
 
 
@@ -60,7 +60,7 @@ O site Books to Scrape foi criado especialmente para a prática de web scraping,
 
 
 
-\## Resultados
+\##Resultados
 
 
 
